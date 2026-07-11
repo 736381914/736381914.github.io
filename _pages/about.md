@@ -18,12 +18,13 @@ I’m very willing to participate in academic discussions and collaborations, so
 # 🔥 News
 
 <ul>
-    <li><span style="font-size:15px;"><em>2026.07:</em> 🎉 One paper is accepted by ACM MM'26.</span></li>
-    <li><span style="font-size:15px;"><em>2025.09:</em> 🎉 One paper is accepted by IEEE TIP.</span></li>
-  	<li><span style="font-size:15px;"><em>2024.04:</em> 🎉 One paper is accepted by IEEE TII.</span></li>
-  	<li><span style="font-size:15px;"><em>2023.07:</em> 🎉 One paper is accepted by IEEE TIM.</span></li>
-  	<li><span style="font-size:15px;"><em>2023.05:</em> 🎉 One paper is accepted by JIFS.</span></li>
+    <li><span style="font-size:15px;"><em>2026.07:</em> 🎉 One paper accepted to ACM MM'26.</span></li>
+    <li><span style="font-size:15px;"><em>2025.09:</em> 🎉 One paper accepted for publication in IEEE TIP.</span></li>
+  	<li><span style="font-size:15px;"><em>2024.04:</em> 🎉 One paper accepted for publication in IEEE TII.</span></li>
+  	<li><span style="font-size:15px;"><em>2023.07:</em> 🎉 One paper accepted for publication in IEEE TIM.</span></li>
+  	<li><span style="font-size:15px;"><em>2023.05:</em> 🎉 One paper accepted for publication in JIFS.</span></li>
 </ul>
+
 
 # 📝 Research
 
