@@ -43,7 +43,7 @@ I’m very willing to participate in academic discussions and collaborations, so
             Yibo Zhou, Xiaokang Zhang, Hai-Miao Hu<sup>†</sup>     
         </div>     
         <div style="font-size:14px;color:#666;margin-top:5px;">       
-            <em>Coming soon~</em>     
+            <em>ACM Multimedia 2026</em>     
         </div>     
         <div style="margin-top:5px;font-size:14px;">              
             <a href="#" style="margin:0 2px;text-decoration:none;color:#1B5CA1;">paper</a> /       
@@ -51,6 +51,7 @@ I’m very willing to participate in academic discussions and collaborations, so
         </div>   
     </div> 
 </div>
+
 
 
 <div style="display:flex;align-items:center;gap:12px;font-family:Arial,Helvetica,sans-serif;max-width:100%;margin-bottom:20px;">   
