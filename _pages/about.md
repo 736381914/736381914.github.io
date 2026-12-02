@@ -9,7 +9,7 @@ redirect_from:
 
 # 😊 About Me
 
-<hr style="height:0; border:0; border-top:1px solid #999; margin:0 0 8px;">
+<hr style="height:0; border:0; border-top:1px solid #999; margin:0 0 5px;">
 
 <span style="font-size:15px;">Hello👋! Since September 2024, I am a Ph.D. student at the <a href="https://scse.buaa.edu.cn/" style="color:#1B5CA1;">School of Computer Science</a>, <a href="https://www.buaa.edu.cn/" style="color:#1B5CA1;">Beihang University</a>, fortunate to be supervised by <a href="http://shi.buaa.edu.cn/huhaimiao/zh_CN/index.htm" style="color:#1B5CA1;">Prof. Hai-Miao Hu</a>. Previously, I obtained my B.Eng. degree in Software Engineering and M.Eng. degree in Artificial Intelligence from <a href="https://www.qdu.edu.cn/" style="color:#1B5CA1;">Qingdao University (QU)</a> and <a href="https://www.sdu.edu.cn/" style="color:#1B5CA1;">Shandong University (SDU)</a> in 2021 and 2024, respectively. During my master's research, I was fortunate to be advised by <a href="https://faculty.sdu.edu.cn/gpyang/" style="color:#1B5CA1;">Prof. Gongping Yang</a> and served as a member of <a href="https://time.sdu.edu.cn/gywm.htm" style="color:#1B5CA1;">TIME Lab</a>.</span>
 
@@ -19,9 +19,9 @@ I’m very willing to participate in academic discussions and collaborations, so
 
 # 🔥 News
 
-<hr style="height:0; border:0; border-top:1px solid #999; margin:0 0 8px;">
+<hr style="height:0; border:0; border-top:1px solid #999; margin:0 0 5px;">
 
-<div style="max-height:170px; overflow-y:auto; padding-right:30px;" role="region" aria-label="News" tabindex="0">
+<div style="max-height:170px; overflow-y:auto; padding-right:30px; margin-bottom:12px;" role="region" aria-label="News" tabindex="0">
 <ul>
     <li><span style="font-size:15px;">[Dec. 2026] 🎉 Our paper <a href="https://github.com/736381914/COAST-Official" title="Keep the Context, Shift the Subject: Context-Grounded Counterfactual Outlier Synthesis for Out-of-Distribution Detection" style="color:#1B5CA1;">COAST</a> was accepted by <strong>AAAI 2027</strong>!</span></li>
     <li><span style="font-size:15px;">[July 2026] 🥂 Our paper <a href="https://dl.acm.org/doi/abs/10.1145/3767308.3835938" title="Fantasy Anything: A Journey of Outlier Imagination Across Unknown Spaces" style="color:#1B5CA1;">Fantasy Anything</a> was accepted by <strong>ACM MM 2026</strong>!</span></li>
@@ -36,7 +36,7 @@ I’m very willing to participate in academic discussions and collaborations, so
 
 # 📝 Research
 
-<hr style="height:0; border:0; border-top:1px solid #999; margin:0 0 8px;">
+<hr style="height:0; border:0; border-top:1px solid #999; margin:0 0 5px;">
 
 <span style="font-size:15px;">My research interests lie in Machine Learning and Computer Vision. Currently, I am particularly interested in Out-of-Distribution (OOD) Detection, especially leveraging synthesized outliers for model regularization. Previously, I conducted in-depth research on Anomaly Detection, with a focus on Surface Anomaly Detection in industrial scenarios.</span>
 
@@ -185,7 +185,7 @@ I’m very willing to participate in academic discussions and collaborations, so
 
 # 🏆 Awards and Honors
 
-<hr style="height:0; border:0; border-top:1px solid #999; margin:0 0 8px;">
+<hr style="height:0; border:0; border-top:1px solid #999; margin:0 0 5px;">
 
 <ul>
     <li><span style="font-size:15px;">First-class Scholarship, School of Computer Science and Engineering, Beihang University, 2025</span></li>
@@ -197,7 +197,7 @@ I’m very willing to participate in academic discussions and collaborations, so
 
 # 🎓 Educations
 
-<hr style="height:0; border:0; border-top:1px solid #999; margin:0 0 8px;">
+<hr style="height:0; border:0; border-top:1px solid #999; margin:0 0 5px;">
 <ul>
     <li><span style="font-size:15px;"><em>2024.09 – Present:</em> Ph.D. in Information and Electronic Engineering, School of Computer Science, Beihang University.</span></li>
   	<li><span style="font-size:15px;"><em>2021.09 – 2024.06:</em> M.Eng. in Artificial Intelligence, School of Software, Shandong University.</span></li>
