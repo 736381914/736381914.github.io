@@ -21,7 +21,7 @@ I’m very willing to participate in academic discussions and collaborations, so
 
 <hr style="height:0; border:0; border-top:1px solid #999; margin:0 0 5px;">
 
-<div style="max-height:170px; overflow-y:auto; padding-right:30px; margin-bottom:12px;" role="region" aria-label="News" tabindex="0">
+<div style="max-height:170px; overflow-y:auto; padding-right:30px; margin-bottom:18px;" role="region" aria-label="News" tabindex="0">
 <ul>
     <li><span style="font-size:15px;">[Dec. 2026] 🎉 Our paper <a href="https://github.com/736381914/COAST-Official" title="Keep the Context, Shift the Subject: Context-Grounded Counterfactual Outlier Synthesis for Out-of-Distribution Detection" style="color:#1B5CA1;">COAST</a> was accepted by <strong>AAAI 2027</strong>!</span></li>
     <li><span style="font-size:15px;">[July 2026] 🥂 Our paper <a href="https://dl.acm.org/doi/abs/10.1145/3767308.3835938" title="Fantasy Anything: A Journey of Outlier Imagination Across Unknown Spaces" style="color:#1B5CA1;">Fantasy Anything</a> was accepted by <strong>ACM MM 2026</strong>!</span></li>
